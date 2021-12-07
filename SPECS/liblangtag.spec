@@ -5,7 +5,7 @@
 
 Name: liblangtag
 Version: 0.6.3
-Release: 8%{?dist}
+Release: 8%{?dist}.1
 Summary: An interface library to access tags for identifying languages
 
 License: LGPLv3+ or MPLv2.0
@@ -134,6 +134,10 @@ export LD_LIBRARY_PATH=`pwd`/liblangtag/.libs:`pwd`/liblangtag-gobject/.libs${LD
 %{_datadir}/gtk-doc/html/%{name}
 
 %changelog
+* Wed Sep 29 2021 Akira TAGOH <tagoh@redhat.com> - 0.6.3-8.1
+- Add CI test.
+  Resolves: rhbz#2008783
+
 * Mon Aug 09 2021 Mohan Boddu <mboddu@redhat.com> - 0.6.3-8
 - Rebuilt for IMA sigs, glibc 2.34, aarch64 flags
   Related: rhbz#1991688
